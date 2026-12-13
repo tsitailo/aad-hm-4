@@ -229,3 +229,4 @@ runs/*.log
 runs/**/done.txt
 runs/progress.txt
 runs/*_pytest.txt
+/.idea/inspectionProfiles/profiles_settings.xml
