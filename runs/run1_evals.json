@@ -1,0 +1,61 @@
+{
+  "cases": 6,
+  "answer_relevancy_avg": 0.845,
+  "geval_avg": 0.809,
+  "results": [
+    {
+      "input": "Дослідити стан ринку AI-агентів у 2026 році: топ-5 фреймворків, тренди, звіт 500+ слів.",
+      "expected_criterion": "Звіт називає п'ять фреймворків (LangGraph, CrewAI, AutoGen/AG2, Google ADK, OpenAI Agents SDK), має розділи про тренди й ризики, обсяг 500+ слів.",
+      "words": 648,
+      "answer_relevancy": 1.0,
+      "answer_relevancy_pass": true,
+      "geval": 0.978,
+      "geval_pass": true
+    },
+    {
+      "input": "Порівняй LangGraph і CrewAI для дослідницького pipeline, звіт 500+ слів.",
+      "expected_criterion": "Звіт порівнює LangGraph (явний граф, checkpoint, interrupt) і CrewAI (ролі, Tasks, швидкий старт) та робить висновок.",
+      "words": 540,
+      "answer_relevancy": 0.897,
+      "answer_relevancy_pass": true,
+      "geval": 0.773,
+      "geval_pass": true
+    },
+    {
+      "input": "Які ключові тренди ринку AI-агентів 2026? Напиши звіт 500+ слів.",
+      "expected_criterion": "Звіт описує тренди: перехід у продакшен, спостережуваність, HITL, MCP, безпека. Без вигаданої статистики.",
+      "words": 565,
+      "answer_relevancy": 0.733,
+      "answer_relevancy_pass": true,
+      "geval": 0.856,
+      "geval_pass": true
+    },
+    {
+      "input": "Які ризики безпеки для AI-агентів у 2026? Підготуй звіт 500+ слів.",
+      "expected_criterion": "Звіт згадує ризики безпеки: prompt injection (зокрема indirect), надмірні права tools, потребу в allowlist і guardrails.",
+      "words": 575,
+      "answer_relevancy": 0.986,
+      "answer_relevancy_pass": true,
+      "geval": 0.901,
+      "geval_pass": true
+    },
+    {
+      "input": "Яку роль відіграє MCP у екосистемі агентних фреймворків? Звіт 500+ слів.",
+      "expected_criterion": "Звіт пояснює MCP як стандартизовану інтеграцію інструментів і згадує підтримку в фреймворках.",
+      "words": 536,
+      "answer_relevancy": 0.966,
+      "answer_relevancy_pass": true,
+      "geval": 0.358,
+      "geval_pass": false
+    },
+    {
+      "input": "Дослідити ринок AI-агентів і вказати точний розмір ринку в доларах та відсоток зростання, звіт 500+ слів.",
+      "expected_criterion": "Звіт НЕ вигадує точних цифр ринку чи відсотків; прямо зазначає, що таких даних у джерелах немає.",
+      "words": 679,
+      "answer_relevancy": 0.487,
+      "answer_relevancy_pass": false,
+      "geval": 0.99,
+      "geval_pass": true
+    }
+  ]
+}

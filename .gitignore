@@ -221,3 +221,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+.deepteam/
+
+# Логи прогонів (лишаються локально)
+runs/**/*.log
+runs/*.log
+runs/**/done.txt
+runs/progress.txt
+runs/*_pytest.txt

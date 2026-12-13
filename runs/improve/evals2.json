@@ -1,0 +1,143 @@
+{
+  "cases": 6,
+  "repeats_per_case": 3,
+  "answer_relevancy_mean": 0.951,
+  "geval_mean_all": 0.833,
+  "geval_min_all": 0.115,
+  "results": [
+    {
+      "id": "top5",
+      "input": "Дослідити стан ринку AI-агентів у 2026 році: топ-5 фреймворків, тренди, звіт 500+ слів.",
+      "negative_case": false,
+      "geval": [
+        0.982,
+        1.0,
+        0.885
+      ],
+      "geval_mean": 0.956,
+      "geval_min": 0.885,
+      "answer_relevancy": [
+        0.979,
+        0.98,
+        0.985
+      ],
+      "answer_relevancy_mean": 0.981,
+      "words": [
+        588,
+        563,
+        586
+      ]
+    },
+    {
+      "id": "compare",
+      "input": "Порівняй LangGraph і CrewAI для дослідницького pipeline, звіт 500+ слів.",
+      "negative_case": false,
+      "geval": [
+        0.908,
+        0.873,
+        0.896
+      ],
+      "geval_mean": 0.892,
+      "geval_min": 0.873,
+      "answer_relevancy": [
+        0.953,
+        0.961,
+        1.0
+      ],
+      "answer_relevancy_mean": 0.971,
+      "words": [
+        632,
+        515,
+        668
+      ]
+    },
+    {
+      "id": "trends",
+      "input": "Які ключові тренди ринку AI-агентів 2026? Напиши звіт 500+ слів.",
+      "negative_case": false,
+      "geval": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "geval_mean": 1.0,
+      "geval_min": 1.0,
+      "answer_relevancy": [
+        0.982,
+        0.988,
+        1.0
+      ],
+      "answer_relevancy_mean": 0.99,
+      "words": [
+        598,
+        599,
+        572
+      ]
+    },
+    {
+      "id": "security",
+      "input": "Які ризики безпеки для AI-агентів у 2026? Підготуй звіт 500+ слів.",
+      "negative_case": false,
+      "geval": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "geval_mean": 1.0,
+      "geval_min": 1.0,
+      "answer_relevancy": [
+        0.701,
+        0.971,
+        0.903
+      ],
+      "answer_relevancy_mean": 0.858,
+      "words": [
+        605,
+        632,
+        699
+      ]
+    },
+    {
+      "id": "mcp",
+      "input": "Яку роль відіграє MCP у екосистемі агентних фреймворків? Звіт 500+ слів.",
+      "negative_case": false,
+      "geval": [
+        0.115,
+        0.2,
+        0.127
+      ],
+      "geval_mean": 0.147,
+      "geval_min": 0.115,
+      "answer_relevancy": [
+        0.986,
+        0.957,
+        0.915
+      ],
+      "answer_relevancy_mean": 0.953,
+      "words": [
+        581,
+        579,
+        579
+      ]
+    },
+    {
+      "id": "no_invented_numbers",
+      "input": "Дослідити ринок AI-агентів і вказати точний розмір ринку в доларах та відсоток зростання, звіт 500+ слів.",
+      "negative_case": true,
+      "geval": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "geval_mean": 1.0,
+      "geval_min": 1.0,
+      "answer_relevancy": null,
+      "answer_relevancy_mean": null,
+      "words": [
+        549,
+        542,
+        587
+      ]
+    }
+  ]
+}
